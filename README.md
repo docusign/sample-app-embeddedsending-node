@@ -40,14 +40,14 @@ Before you can run this sample app on your local machine, you must first create 
 7. Connect your integration, see [the next section](#configure-environment-variables-and-private-key)
 
 ### Configure environment variables and private key
-1. Rename the **.env.example** file in the root directory to **.env**, and update the followig required variables in the file:
+1. Rename the **.env.example** file in the root directory to **.env**, and update the following required variables in the file:
   - ``DS_CLIENT_ID`` - an Integration key of your app (UUID). Located on the "Apps and Keys" page
   - ``DS_CLIENT_SECRET`` - ID of a secret key for your application (UUID)
   - ``JWT_USER_ID`` - a UUID unique to each user's Docusign Account, located on the "Apps and Keys" page under "My Account Information" section.
 
 > **Note:** Protect your integration key and client secret. You should make sure that the **.env** file will not be stored in your source code repository.
 
-2. Rename the **example_private.key** file to **private.key**, and paste your complete private RSA key into this file (including the header and footer of the key). This should be the private RSA you should have gotten when you created your Docusign account.
+2. Rename the **example_private.key** file to **private.key**, and paste your complete private RSA key into this file (including the header and footer of the key). This should be the private RSA key you should have gotten when you created your Docusign account.
 
 
 ## Running the Embedded Sending Sample App in development mode

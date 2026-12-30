@@ -18,7 +18,7 @@ export default class AuthService {
       if (authType === LoginStatus.ACG) {
         const isLoggedIn = await api.acg.loginStatus();
         if (!isLoggedIn) {
-          // Our access token has been expired
+          // Our access token has expired
           await api.acg.logout();
           return false;
         }
@@ -27,7 +27,7 @@ export default class AuthService {
       if (authType === LoginStatus.JWT) {
         const isLoggedIn = await api.jwt.loginStatus();
         if (!isLoggedIn) {
-          // Our access token has been expired
+          // Our access token has expired
           await api.jwt.login();
           return true;
         }
