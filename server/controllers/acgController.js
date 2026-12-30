@@ -39,11 +39,11 @@ class ACGController {
 
     // The DocuSign Passport strategy looks up the user's account information via OAuth::userInfo.
     // See https://developers.docusign.com/esign-rest-api/guides/authentication/user-info-endpoints
-    // The data includes the user's information and information on the accounts the user has access too.
+    // The data includes the user's information and information on the accounts the user has access to.
     //
     // To make an API or SDK call, the accountId and baseUri are needed.
     //
-    // A user can (and often) belongs to multiple accounts.
+    // A user can (and often does) belong to multiple accounts.
     // You can search for a specific account the user has, or
     // give the user the choice of account to use, or use
     // the user's default account. This example looks for a specific account or the default account.

@@ -43,7 +43,7 @@ class JwtController {
    */
   async login(req, res, next) {
     // As long as the user has attempted to login before, they have either successfully
-    // logged in or was redirected to the consent URL and then redirected back to the
+    // logged in or were redirected to the consent URL and then redirected back to the
     // app. Only set the user to logged out if an unknown error occurred during the
     // login process.
     req.session.authMethod = AuthMethod.JWT;

@@ -103,7 +103,7 @@ const docusignStrategy = new DocusignStrategy(
     // We store the data in the session in ACGController.getAndSaveDefaultAccountInfo
     const user = profile;
     user.accessToken = accessToken;
-    user.refreshToken = refreshToken; // not used in this app, but still save it for production perposes
+    user.refreshToken = refreshToken; // not used in this app, but still save it for production purposes
     user.expiresIn = params.expires_in;
     user.tokenExpirationTimestamp = moment().add(user.expiresIn, 'seconds');
     return done(null, user);
